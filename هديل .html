@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>هديل موقعي الشخصي </title>
+    <style>
+        body {
+            font-family: 'Tahoma', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f4f4f4;
+            color: #333;
+            scroll-behavior: smooth;
+        }
+        header {
+            background: linear-gradient(45deg, #846a9f, #846a9f);
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+        }
+        header h1 {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+        nav {
+            background: #c3b8ef;
+            display: flex;
+            justify-content: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        nav a {
+            color: white;
+            padding: 14px 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            background: #8792f4;
+            transition: 0.3s;
+        }
+        section {
+            padding: 40px 20px;
+            text-align: center;
+        }
+        h2 {
+            color: #061307;
+            margin-bottom: 20px;
+        }
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            width: 250px;
+            transition: transform 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-10px);
+        }
+        .skills {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+        .skill {
+            background: #846a9f;
+            color: white;
+            padding: 10px;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>مرحباً! أنا هديل</h1>
+        <p>مطورة ويب ومصممة واجهات     </p>
+    </header>
+
+    <nav>
+        <a href="#about">عنّي</a>
+        <a href="#skills">المهارات</a>
+        <a href="#projects">المشاريع</a>
+        <a href="#hobbies">الهوايات</a>
+        <a href="#contact">تواصل معي</a>
+    </nav>
+
+    <section id="about">
+        <h2>عنّي</h2>
+        <p>أنا مطورة ويب شغوفه بإنشاء مواقع مبتكرة وسهلة الاستخدام. أسعى دائماً للتعلم وتطوير مهاراتي في تقنيات الويب الحديثة.</p>
+    </section>
+
+    <section id="skills">
+        <h2>المهارات</h2>
+        <div class="skills">
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">PHP</div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>المشاريع</h2>
+        <div class="container">
+            <div class="card">
+                <h3>موقع متجر إلكتروني</h3>
+                <p> لتسهيل شراء المنتجات</p>
+            </div>
+            <div class="card">
+                <h3>تطبيق تنظيم حفلات</h3>
+                <p>يسهل لنا المناسبات </p>
+            </div>
+            <div class="card">
+                <h3>موقع توظيف</h3>
+                <p> تسهيل عملية ايجاد الوظائف </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="hobbies">
+        <h2>الهوايات</h2>
+        <div class="container">
+            <div class="card">التصميم </div>
+            <div class="card">قراءة  الكتب</div>
+            <div class="card">الرسم</div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>تواصل معي</h2>
+        <p>يمكنك التواصل عبر البريد: <strong> HL-33.com</strong></p>
+    </section>
+
+    <footer>
+        <p>© 2025 جميع الحقوق محفوظة</p>
+    </footer>
+
+</body>
+</html>
